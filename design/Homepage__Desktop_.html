@@ -1,0 +1,521 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERFUMEPAGLU — Find Your Next Obsession</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="45b3868400e6d731===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-background': '#F8F6F1',
+        'secondary-background': '#EEEAE2',
+        'primary-text': '#25231F',
+        'secondary-text': '#77736B',
+        'muted-text': '#5E5A53',
+        'accent': '#B39A70',
+        'accent-deep': '#705B37',
+        'white': '#FFFFFF',
+        'dark-section': '#24221F',
+        'on-dark-section': '#F8F6F1',
+        'on-dark-section-muted': '#CBC6BF',
+        'primary': '#25231F',
+        'on-primary': '#FFFFFF',
+        'surface': '#F8F6F1',
+        'on-surface': '#25231F',
+        'surface-container': '#EEEAE2',
+        'surface-container-low': '#F3EFE8',
+        'surface-bright': '#FFFFFF',
+        'outline': '#CBC6BF',
+        'outline-variant': '#E2DDD3',
+        'success': '#2F6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6220',
+        'on-warning': '#FFFFFF',
+        'error': '#A32A29',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&amp;family=Lato:wght@300;400;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Storefront Desktop Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="font-headline text-headline-md tracking-widest uppercase text-on-surface" data-design-text-token="headline-md">PERFUMEPAGLU</a>
+
+        <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+          <a href="#new-arrivals" class="font-body text-label-md uppercase tracking-widest text-on-surface hover:text-accent-deep transition-colors duration-state-change" data-design-text-token="label-md">New Arrivals</a>
+          <a href="#bestsellers" class="font-body text-label-md uppercase tracking-widest text-on-surface hover:text-accent-deep transition-colors duration-state-change" data-design-text-token="label-md">Shop All</a>
+          <a href="#brands" class="font-body text-label-md uppercase tracking-widest text-on-surface hover:text-accent-deep transition-colors duration-state-change" data-design-text-token="label-md">Brands</a>
+          <a href="#decants" class="font-body text-label-md uppercase tracking-widest text-on-surface hover:text-accent-deep transition-colors duration-state-change" data-design-text-token="label-md">Decants</a>
+          <a href="#collections" class="font-body text-label-md uppercase tracking-widest text-on-surface hover:text-accent-deep transition-colors duration-state-change" data-design-text-token="label-md">Collections</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" aria-label="Search fragrances" class="w-10 h-10 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+          <button type="button" aria-label="Customer account" class="w-10 h-10 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </button>
+          <button type="button" aria-label="Wishlist" class="w-10 h-10 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          </button>
+          <button type="button" aria-label="Shopping cart, 2 items" class="relative w-10 h-10 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span class="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-primary text-on-primary font-mono text-[10px] flex items-center justify-center tabular-nums">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="border-b border-outline-variant bg-surface">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl py-16 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <p class="font-body text-label-md uppercase tracking-widest text-accent-deep" data-design-text-token="label-md">Curated Arabian Perfumery</p>
+            <h1 class="font-headline text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">Find Your Next Obsession.</h1>
+            <p class="font-body text-body-lg text-muted-text max-w-md text-pretty" data-design-text-token="body-lg">
+              Explore extraordinary Middle Eastern fragrances, one discovery at a time.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#bestsellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-3.5 bg-primary text-on-primary rounded-xs uppercase tracking-widest transition-colors duration-state-change hover:bg-dark-section">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Explore Fragrances</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#decants" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3.5 bg-transparent text-on-surface border border-primary rounded-xs uppercase tracking-widest transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Discover Decants</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="aspect-[16/10] bg-surface-container border border-outline-variant rounded-xs overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDL9466RXs1Fjyj1WnOHaF_W7RqJU1V8F6rUPDBxd142Z_nkDfBdvwYGQrVGC-lhkS7SAPc8o39-5RBSjLTEpVBqB0yCF-139OrpkiHOY_pmSFk_Nu1oudGA-A4y6zTqT3n8cqPa9pIdjr1JEjtCi10CoC7JYOPMJBD53AyjBWy0OynIDBpkQknC_GaMKHdEekaC9XA64t4RXO0odGgOJX3eK0Y-NstY8ReJHmjpFoxN6HhvNLH3tk" alt="Sculpted Middle Eastern amber glass perfume flacons on warm travertine stone" class="w-full h-full object-cover" data-stitch-original-src="de2eb5478c46d80b===../../images/hero_editorial.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. Featured Categories -->
+      <section id="collections" class="py-16 border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl">
+          <div class="flex items-end justify-between mb-gutter-xl">
+            <div>
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Featured Categories</h2>
+              <p class="font-body text-body-md text-muted-text mt-gutter-xs" data-design-text-token="body-md">Olfactory signatures curated across heritage houses and modern ateliers.</p>
+            </div>
+            <a href="#" class="font-body text-label-md uppercase tracking-widest text-on-surface border-b border-primary pb-1 hover:text-accent-deep" data-design-text-token="label-md">View All Collections</a>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-lg">
+            <a href="#" class="group bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm hover:border-primary transition-colors duration-state-change">
+              <span class="font-body text-label-sm uppercase tracking-widest text-accent-deep" data-design-text-token="label-sm">Resinous &amp; Smoky</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Royal Oud &amp; Woods</h3>
+              <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Aged agarwood, smoky birch, and dark incense compositions.</p>
+            </a>
+            <a href="#" class="group bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm hover:border-primary transition-colors duration-state-change">
+              <span class="font-body text-label-sm uppercase tracking-widest text-accent-deep" data-design-text-token="label-sm">Warm &amp; Spiced</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Amber &amp; Gourmand</h3>
+              <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Cardamom, roasted coffee, dates, and golden labdanum.</p>
+            </a>
+            <a href="#" class="group bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm hover:border-primary transition-colors duration-state-change">
+              <span class="font-body text-label-sm uppercase tracking-widest text-accent-deep" data-design-text-token="label-sm">Velvet Petals</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Taif Rose &amp; Saffron</h3>
+              <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">High-altitude damask rose woven with crimson saffron threads.</p>
+            </a>
+            <a href="#" class="group bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm hover:border-primary transition-colors duration-state-change">
+              <span class="font-body text-label-sm uppercase tracking-widest text-accent-deep" data-design-text-token="label-sm">Skin &amp; Clean</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">White Musk &amp; Jasmine</h3>
+              <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Luminous Arabian jasmine layered over clean, airy white musks.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Bestselling Fragrances -->
+      <section id="bestsellers" class="py-16 border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl">
+          <div class="flex items-end justify-between mb-gutter-xl">
+            <div>
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Bestselling Fragrances</h2>
+              <p class="font-body text-body-md text-muted-text mt-gutter-xs" data-design-text-token="body-md">Most-requested full bottles and discovery decants this season.</p>
+            </div>
+            <a href="#" class="font-body text-label-md uppercase tracking-widest text-on-surface border-b border-primary pb-1 hover:text-accent-deep" data-design-text-token="label-md">Shop All</a>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Card 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-bright border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+              <div class="aspect-[4/5] bg-surface-container relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMlUxsYJbnMSPOhVRELHMTz0g8edzt5DFEXFkPT61TzAtnV9Vb6nA_tzXhGO4v-QOCopnJTtN65eSoUsizj7iqBGc_k_YsmXjcZYO-fn9j2RBk8bexSGktRjpZ6Wm6iqtgRpbwbez8MjWJZNq4OKGqSeU5Np0YdkWqa2janjpdJwvmtdk5lC_0dulfWv5hN8pfGZZ96ti6z7xyYhITwPGvbdJyLGJccAgwBUxzfo1B7vTiUwNxJzLIBE8" alt="Amouage Interlude Black Iris" class="w-full h-full object-cover" data-stitch-original-src="b5e0095f124aecfa===../../images/perfume_oud_amber.jpg">
+                <button type="button" aria-label="Save Interlude Black Iris to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div>
+                  <p class="font-body text-label-sm uppercase tracking-widest text-muted-text" data-design-text-token="label-sm">Amouage</p>
+                  <h3 class="font-headline text-headline-sm text-on-surface mt-0.5" data-design-text-token="headline-sm">Interlude Black Iris</h3>
+                  <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Amber Woody • 5ml – 100ml</p>
+                </div>
+                <div class="pt-gutter-sm mt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">From $18.00</span>
+                  <button type="button" class="px-3 py-1.5 bg-primary text-on-primary rounded-xs font-body text-label-sm uppercase tracking-wider hover:bg-dark-section transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Quick Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-bright border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+              <div class="aspect-[4/5] bg-surface-container relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkp6jPhDOdAR0UvYqVXSQFCYJFluX4U-KQq4Iz-PUz3G9sseBppPnOXCtmfkYfJZXv1rNlVjwW04_xLFRCziFKsRXoIfkZ_Q4duuba1OsDxA1CACzX3Ro7ocp-_o-ji1_4BHxIHByVC7ovY1TK3PZUk6gTev3-lp4WPlF1WsH-VvRoIfXQgHq8Xq6DjlCNbJPoA22ImhJ21Ymbr3MvUs1kUep4We8_GDAG9X2ciKDP-_MKTWNzUjhcrDGI97qJ" alt="Lattafa Khamrah Qahwa" class="w-full h-full object-cover" data-stitch-original-src="71edbe08ab99a2f7===../../images/perfume_rose_saffron.jpg">
+                <button type="button" aria-label="Save Khamrah Qahwa to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div>
+                  <p class="font-body text-label-sm uppercase tracking-widest text-muted-text" data-design-text-token="label-sm">Lattafa Pride</p>
+                  <h3 class="font-headline text-headline-sm text-on-surface mt-0.5" data-design-text-token="headline-sm">Khamrah Qahwa</h3>
+                  <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Spicy Gourmand • 5ml – 100ml</p>
+                </div>
+                <div class="pt-gutter-sm mt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">From $9.00</span>
+                  <button type="button" class="px-3 py-1.5 bg-primary text-on-primary rounded-xs font-body text-label-sm uppercase tracking-wider hover:bg-dark-section transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Quick Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-bright border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+              <div class="aspect-[4/5] bg-surface-container relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC18w2_WdDn7-59AlpMMNPAPfccW7YUG63MK2HbPqYw-8cYjsG4FK6Gb5iiZ5Lm9DQtvmMeDglkM4QafTOtk6qIqTxGQeR8CIehW0Z1JVLuBA-aPaLPyxMGGf9d4NlukztP_VDT5GlMR032d64LIKJ_SPKK2No9ZrmLWV8JlMacscCE8f4xD_2hb6wR7y02uUYzSFtd-tsexzS6W05qgQJu-zih8Mn6xfJQLYI6RpOsxh07Q4v--RVhv4nI4kle" alt="Rasasi La Yuqawam Pour Homme" class="w-full h-full object-cover" data-stitch-original-src="8627e72050bce1a5===../../images/perfume_incense_wood.jpg">
+                <button type="button" aria-label="Save La Yuqawam to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div>
+                  <p class="font-body text-label-sm uppercase tracking-widest text-muted-text" data-design-text-token="label-sm">Maison Rasasi</p>
+                  <h3 class="font-headline text-headline-sm text-on-surface mt-0.5" data-design-text-token="headline-sm">La Yuqawam Homme</h3>
+                  <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Leather Suede • 5ml – 75ml</p>
+                </div>
+                <div class="pt-gutter-sm mt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">From $12.00</span>
+                  <button type="button" class="px-3 py-1.5 bg-primary text-on-primary rounded-xs font-body text-label-sm uppercase tracking-wider hover:bg-dark-section transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Quick Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-bright border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full">
+              <div class="aspect-[4/5] bg-surface-container relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZbX-TJ4a_X06EBVX0stH5x9Hp3eMsbbegcB6BbwaadzDYV7WuZQrvpVztdXTrE3C6qq5RlsqazMwRiy62oNvoD8fRodli3x8EE7Acx5IwZUssLw214mpIpBpf2odgoCpLKm1d3GEyGTScEbsfph48JTaI_7EGcuBK0DHkhxeHoqANWwLj-yKXXDNHMe-IhSLeGeMKM6gfrJVOtyuxcaTLjJHb0URo5oOjMkZZ8-hBTFM85Y-zUJr9Rap3Ftr0" alt="Swiss Arabian Shaghaf Oud Aswad" class="w-full h-full object-cover" data-stitch-original-src="fd214e3f19ad2835===../../images/perfume_jasmine_musk.jpg">
+                <button type="button" aria-label="Save Shaghaf Oud to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div>
+                  <p class="font-body text-label-sm uppercase tracking-widest text-muted-text" data-design-text-token="label-sm">Swiss Arabian</p>
+                  <h3 class="font-headline text-headline-sm text-on-surface mt-0.5" data-design-text-token="headline-sm">Shaghaf Oud Tonka</h3>
+                  <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Floral Amber • 5ml – 75ml</p>
+                </div>
+                <div class="pt-gutter-sm mt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">From $11.00</span>
+                  <button type="button" class="px-3 py-1.5 bg-primary text-on-primary rounded-xs font-body text-label-sm uppercase tracking-wider hover:bg-dark-section transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Quick Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Shop by Brand -->
+      <section id="brands" class="py-16 bg-surface-container border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl">
+          <div class="flex items-end justify-between mb-gutter-xl">
+            <div>
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Shop by Brand</h2>
+              <p class="font-body text-body-md text-muted-text mt-gutter-xs" data-design-text-token="body-md">Distinguished Middle Eastern houses from Oman, Dubai, and Riyadh.</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-5 gap-gutter-md">
+            <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg text-center hover:border-primary transition-colors duration-state-change">
+              <p class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Amouage</p>
+              <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Muscat, Oman</p>
+            </a>
+            <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg text-center hover:border-primary transition-colors duration-state-change">
+              <p class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Lattafa</p>
+              <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Dubai, UAE</p>
+            </a>
+            <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg text-center hover:border-primary transition-colors duration-state-change">
+              <p class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Rasasi</p>
+              <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Dubai, UAE</p>
+            </a>
+            <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg text-center hover:border-primary transition-colors duration-state-change">
+              <p class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Swiss Arabian</p>
+              <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Sharjah, UAE</p>
+            </a>
+            <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg text-center hover:border-primary transition-colors duration-state-change">
+              <p class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Afnan</p>
+              <p class="font-body text-body-sm text-muted-text mt-1" data-design-text-token="body-sm">Dubai, UAE</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Decant Discovery Section -->
+      <section id="decants" class="py-16 border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-6">
+            <div class="aspect-[4/3] bg-surface-container border border-outline-variant rounded-xs overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC36lSx_f8h3Gjn3Yx6aAfqfSLvu2pEkWf5rVJ0zTuR9tzjauzKty2mROV1tvRAZvQ0wpzl7bJnmS9piDOlD94VWVxoTV1ArYmcDbjrWcEhzhPeXgp6_HiGR7Qc_00SrG3eNbzNH3A2madrIMgVkaJktmkzBznXPpBA0TXtAYssej6w96cFmg7og2xe-C6pT5XcfKqwcD9005lFDSvkFRFPntIX296Igsp35KGzNfKOfFn-SMLKhJuA8R53j627" alt="Three glass fragrance decant atomizers on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="5e719f4ccb8f6824===../../images/decant_discovery_set.jpg">
+            </div>
+          </div>
+          <div class="col-span-6 flex flex-col gap-gutter-md pl-gutter-lg">
+            <p class="font-body text-label-md uppercase tracking-widest text-accent-deep" data-design-text-token="label-md">The Decant Programme</p>
+            <h2 class="font-headline text-display-md text-on-surface" data-design-text-token="display-md">Wear Before You Commit.</h2>
+            <p class="font-body text-body-lg text-muted-text max-w-prose" data-design-text-token="body-lg">
+              Hand-filled in 5ml, 10ml, and 30ml glass atomizers directly from authentic retail flacons. Experience complex oud and amber dry-downs on your skin for weeks before investing in a full bottle.
+            </p>
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-sm">
+              <div class="border border-outline-variant bg-surface-bright p-gutter-md rounded-xs">
+                <p class="font-mono text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">5ml</p>
+                <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">~75 sprays</p>
+              </div>
+              <div class="border border-outline-variant bg-surface-bright p-gutter-md rounded-xs">
+                <p class="font-mono text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">10ml</p>
+                <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">~150 sprays</p>
+              </div>
+              <div class="border border-outline-variant bg-surface-bright p-gutter-md rounded-xs">
+                <p class="font-mono text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">30ml</p>
+                <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Travel flacon</p>
+              </div>
+            </div>
+            <div class="pt-gutter-sm">
+              <a href="#" class="inline-flex items-center justify-center px-gutter-lg py-3.5 bg-primary text-on-primary rounded-xs uppercase tracking-widest font-body text-label-lg hover:bg-dark-section transition-colors duration-state-change" data-design-text-token="label-lg">Build a Discovery Set</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Full Bottle Collection & 6. New Arrivals (Combined Editorial Grid) -->
+      <section id="new-arrivals" class="py-16 border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-5 bg-surface-container border border-outline-variant rounded-sm p-gutter-xl flex flex-col justify-between">
+            <div>
+              <p class="font-body text-label-md uppercase tracking-widest text-accent-deep" data-design-text-token="label-md">Full Bottle Archive</p>
+              <h2 class="font-headline text-headline-lg text-on-surface mt-gutter-sm" data-design-text-token="headline-lg">Collector Flacons</h2>
+              <p class="font-body text-body-md text-muted-text mt-gutter-md" data-design-text-token="body-md">
+                Sealed 75ml and 100ml presentation bottles sourced directly from Arabian fragrance houses.
+              </p>
+            </div>
+            <div class="mt-gutter-xl">
+              <a href="#" class="inline-flex items-center gap-gutter-sm font-body text-label-lg uppercase tracking-widest text-on-surface border-b border-primary pb-1 hover:text-accent-deep" data-design-text-token="label-lg">
+                <span>Browse Full Bottles</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <div class="col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-end justify-between">
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">New Arrivals</h2>
+              <a href="#" class="font-body text-label-md uppercase tracking-widest text-on-surface border-b border-primary pb-1" data-design-text-token="label-md">See All New</a>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-lg">
+              <article class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-md flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkp6jPhDOdAR0UvYqVXSQFCYJFluX4U-KQq4Iz-PUz3G9sseBppPnOXCtmfkYfJZXv1rNlVjwW04_xLFRCziFKsRXoIfkZ_Q4duuba1OsDxA1CACzX3Ro7ocp-_o-ji1_4BHxIHByVC7ovY1TK3PZUk6gTev3-lp4WPlF1WsH-VvRoIfXQgHq8Xq6DjlCNbJPoA22ImhJ21Ymbr3MvUs1kUep4We8_GDAG9X2ciKDP-_MKTWNzUjhcrDGI97qJ" alt="Afnan Supremacy Not Only Intense" class="w-24 h-28 object-cover rounded-xs bg-surface-container shrink-0" data-stitch-original-src="71edbe08ab99a2f7===../../images/perfume_rose_saffron.jpg">
+                <div class="flex flex-col gap-1">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-accent-deep" data-design-text-token="label-sm">Afnan</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Turathi Brown</h3>
+                  <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Spiced Amber • 100ml</p>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums mt-1" data-design-text-token="mono-md">$54.00</span>
+                </div>
+              </article>
+              <article class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-md flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMlUxsYJbnMSPOhVRELHMTz0g8edzt5DFEXFkPT61TzAtnV9Vb6nA_tzXhGO4v-QOCopnJTtN65eSoUsizj7iqBGc_k_YsmXjcZYO-fn9j2RBk8bexSGktRjpZ6Wm6iqtgRpbwbez8MjWJZNq4OKGqSeU5Np0YdkWqa2janjpdJwvmtdk5lC_0dulfWv5hN8pfGZZ96ti6z7xyYhITwPGvbdJyLGJccAgwBUxzfo1B7vTiUwNxJzLIBE8" alt="Lattafa Badee Al Oud" class="w-24 h-28 object-cover rounded-xs bg-surface-container shrink-0" data-stitch-original-src="b5e0095f124aecfa===../../images/perfume_oud_amber.jpg">
+                <div class="flex flex-col gap-1">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-accent-deep" data-design-text-token="label-sm">Lattafa</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Bade&#39;e Al Oud</h3>
+                  <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Saffron Oud • 100ml</p>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums mt-1" data-design-text-token="mono-md">$42.00</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Fragrance Notes Explorer -->
+      <section class="py-16 border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl text-center">
+          <p class="font-body text-label-md uppercase tracking-widest text-accent-deep" data-design-text-token="label-md">Olfactory Index</p>
+          <h2 class="font-headline text-headline-lg text-on-surface mt-gutter-xs" data-design-text-token="headline-lg">Explore by Fragrance Note</h2>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm mt-gutter-lg max-w-3xl mx-auto">
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">Cambodian Oud</a>
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">Kashmiri Saffron</a>
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">Taif Rose</a>
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">Frankincense</a>
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">Black Cardamom</a>
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">Labdanum Amber</a>
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">Roasted Coffee</a>
+            <a href="#" class="px-4 py-2 bg-surface-bright border border-outline-variant rounded-full font-body text-body-md text-on-surface hover:border-primary hover:bg-surface-container transition-colors duration-state-change">White Musk</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Editorial Brand Story (Dark Section #24221F) -->
+      <section class="bg-dark-section text-on-dark-section py-20">
+        <div class="max-w-[1360px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-6 flex flex-col gap-gutter-md">
+            <p class="font-body text-label-md uppercase tracking-widest text-accent" data-design-text-token="label-md">Our Philosophy</p>
+            <h2 class="font-headline text-display-md text-on-dark-section" data-design-text-token="display-md">Heritage Craft, Accessible Discovery.</h2>
+            <p class="font-body text-body-lg text-on-dark-section-muted max-w-prose" data-design-text-token="body-lg">
+              Arabian perfumery has always celebrated patience—resin aged in clay, rose petals distilled at dawn, and oud layered to linger from dusk until morning. PerfumePaglu bridges centuries-old craftsmanship with modern, unhurried scent discovery.
+            </p>
+          </div>
+          <div class="col-span-6">
+            <div class="aspect-[4/3] border border-outline rounded-xs overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOPGy6N3bwGV15EawffXdr8UN6kOX-2QBcM5Gos4zqARrPNfX-HxfD146sG5oryCv-ToQNV12HMpROA9sB1DUhnh_B1GhB69Q768rKXr4MJbOCwMH09gS6d8QruyWvuo35tnVChIfpr04aB3Tdy2qUv8x4zRTqeppaiDaoM73rUEXy9iEsB80inlruwfnw5IChUMU35-skFDM4yuhh30DRKvCLEdju75e8uQiUeyG2Jy3BWjxtsyy5W7w" alt="Raw agarwood oud chips, amber resin, and brass apothecary vessel" class="w-full h-full object-cover" data-stitch-original-src="4934c3da90f8932b===../../images/brand_story_craft.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Newsletter -->
+      <section class="py-16 bg-surface-container border-b border-outline-variant">
+        <div class="max-w-xl mx-auto px-gutter-lg text-center flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">The Discovery Dispatch</h2>
+          <p class="font-body text-body-md text-muted-text" data-design-text-token="body-md">
+            Receive quiet notes on new Arabian house arrivals, limited decant drops, and seasonal scent guides.
+          </p>
+          <form class="flex items-center gap-gutter-sm mt-gutter-xs" onsubmit="return false;">
+            <input type="email" placeholder="Your email address" aria-label="Email address" class="flex-1 px-4 py-3 bg-surface-bright border border-outline-variant rounded-xs font-body text-body-md text-on-surface placeholder:text-muted-text focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            <button type="submit" class="px-gutter-lg py-3 bg-primary text-on-primary rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-dark-section transition-colors duration-state-change">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 10. Shared Storefront Footer -->
+    <footer class="bg-dark-section text-on-dark-section py-16">
+      <div class="max-w-[1360px] mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-4 flex flex-col gap-gutter-sm">
+          <p class="font-headline text-headline-md tracking-widest uppercase text-on-dark-section" data-design-text-token="headline-md">PERFUMEPAGLU</p>
+          <p class="font-body text-body-md text-on-dark-section-muted max-w-xs" data-design-text-token="body-md">
+            Find Your Next Obsession. A curated portfolio destination for Middle Eastern and Arabian fragrance discovery.
+          </p>
+        </div>
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <p class="font-body text-label-md uppercase tracking-widest text-accent" data-design-text-token="label-md">Shop</p>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">New Arrivals</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Bestsellers</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Full Bottles</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Discovery Decants</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <p class="font-body text-label-md uppercase tracking-widest text-accent" data-design-text-token="label-md">Houses</p>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Amouage</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Lattafa Perfumes</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Maison Rasasi</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Swiss Arabian</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <p class="font-body text-label-md uppercase tracking-widest text-accent" data-design-text-token="label-md">Client Care</p>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Decant Authenticity</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Shipping &amp; Packaging</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Account &amp; Orders</a>
+          <a href="#" class="font-body text-body-sm text-on-dark-section-muted hover:text-on-dark-section">Admin Portal</a>
+        </div>
+      </div>
+      <div class="max-w-[1360px] mx-auto px-gutter-xl mt-12 pt-gutter-lg border-t border-outline/20 flex items-center justify-between">
+        <p class="font-body text-body-sm text-on-dark-section-muted" data-design-text-token="body-sm">© 2026 PERFUMEPAGLU. Portfolio Demonstration.</p>
+        <p class="font-body text-body-sm text-on-dark-section-muted" data-design-text-token="body-sm">Crafted with quiet precision.</p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

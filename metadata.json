@@ -1,0 +1,6 @@
+{
+  "name": "PERFUMEPAGLU",
+  "description": "Curated Middle Eastern and Arabian fragrance discovery — collector flacons and hand-filled glass decants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

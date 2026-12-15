@@ -1,0 +1,275 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PERFUMEPAGLU — Mobile Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="45b3868400e6d731===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-background': '#F8F6F1',
+        'secondary-background': '#EEEAE2',
+        'primary-text': '#25231F',
+        'secondary-text': '#77736B',
+        'muted-text': '#5E5A53',
+        'accent': '#B39A70',
+        'accent-deep': '#705B37',
+        'white': '#FFFFFF',
+        'dark-section': '#24221F',
+        'on-dark-section': '#F8F6F1',
+        'on-dark-section-muted': '#CBC6BF',
+        'primary': '#25231F',
+        'on-primary': '#FFFFFF',
+        'surface': '#F8F6F1',
+        'on-surface': '#25231F',
+        'surface-container': '#EEEAE2',
+        'surface-container-low': '#F3EFE8',
+        'surface-bright': '#FFFFFF',
+        'outline': '#CBC6BF',
+        'outline-variant': '#E2DDD3',
+        'success': '#2F6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6220',
+        'on-warning': '#FFFFFF',
+        'error': '#A32A29',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&amp;family=Lato:wght@300;400;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="px-gutter-md h-16 flex items-center justify-between">
+        <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" class="w-11 h-11 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <a href="#" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface" data-design-text-token="headline-sm">PERFUMEPAGLU</a>
+        <div class="flex items-center gap-1">
+          <button type="button" aria-label="Search fragrances" class="w-11 h-11 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+          <button type="button" aria-label="Shopping cart, 2 items" class="relative w-11 h-11 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span class="absolute top-2 right-2 w-4 h-4 rounded-full bg-primary text-on-primary font-mono text-[10px] flex items-center justify-center tabular-nums">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 bg-dark-section/40">
+      <nav aria-label="Mobile Navigation" class="w-80 max-w-full min-h-screen bg-surface border-r border-outline-variant p-gutter-lg flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+            <span class="font-headline text-headline-sm tracking-widest uppercase text-on-surface">PERFUMEPAGLU</span>
+            <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="w-10 h-10 inline-flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <div class="flex flex-col gap-gutter-md pt-gutter-lg">
+            <a href="#" class="font-headline text-headline-sm text-on-surface py-1">New Arrivals</a>
+            <a href="#" class="font-headline text-headline-sm text-on-surface py-1">Shop All</a>
+            <a href="#" class="font-headline text-headline-sm text-on-surface py-1">Brands</a>
+            <a href="#" class="font-headline text-headline-sm text-on-surface py-1">Decants</a>
+            <a href="#" class="font-headline text-headline-sm text-on-surface py-1">Collections</a>
+          </div>
+        </div>
+        <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+          <a href="#" class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface py-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span>Account</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface py-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            <span>Wishlist</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+
+    <main class="flex-1">
+      <!-- Hero Mobile -->
+      <section class="px-gutter-md py-gutter-lg border-b border-outline-variant">
+        <div class="aspect-[4/3] bg-surface-container border border-outline-variant rounded-xs overflow-hidden mb-gutter-lg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDL9466RXs1Fjyj1WnOHaF_W7RqJU1V8F6rUPDBxd142Z_nkDfBdvwYGQrVGC-lhkS7SAPc8o39-5RBSjLTEpVBqB0yCF-139OrpkiHOY_pmSFk_Nu1oudGA-A4y6zTqT3n8cqPa9pIdjr1JEjtCi10CoC7JYOPMJBD53AyjBWy0OynIDBpkQknC_GaMKHdEekaC9XA64t4RXO0odGgOJX3eK0Y-NstY8ReJHmjpFoxN6HhvNLH3tk" alt="Sculpted Arabian perfume flacons on warm stone" class="w-full h-full object-cover" data-stitch-original-src="de2eb5478c46d80b===../../images/hero_editorial.jpg">
+        </div>
+        <p class="font-body text-label-sm uppercase tracking-widest text-accent-deep" data-design-text-token="label-sm">Curated Arabian Perfumery</p>
+        <h1 class="font-headline text-display-lg-mobile text-on-surface mt-gutter-xs text-balance" data-design-text-token="display-lg-mobile">Find Your Next Obsession.</h1>
+        <p class="font-body text-body-md text-muted-text mt-gutter-sm text-pretty" data-design-text-token="body-md">
+          Explore extraordinary Middle Eastern fragrances, one discovery at a time.
+        </p>
+        <div class="flex flex-col gap-gutter-sm mt-gutter-lg">
+          <a href="#mobile-bestsellers" class="w-full py-3.5 bg-primary text-on-primary rounded-xs text-center font-body text-label-lg uppercase tracking-widest" data-design-text-token="label-lg">Explore Fragrances</a>
+          <a href="#mobile-decants" class="w-full py-3.5 bg-transparent text-on-surface border border-primary rounded-xs text-center font-body text-label-lg uppercase tracking-widest" data-design-text-token="label-lg">Discover Decants</a>
+        </div>
+      </section>
+
+      <!-- Featured Categories -->
+      <section class="px-gutter-md py-gutter-xl border-b border-outline-variant">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface mb-gutter-md" data-design-text-token="headline-lg-mobile">Featured Categories</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-md">
+            <p class="font-body text-label-sm uppercase text-accent-deep">Woods</p>
+            <h3 class="font-headline text-title-lg text-on-surface mt-1">Royal Oud</h3>
+          </a>
+          <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-md">
+            <p class="font-body text-label-sm uppercase text-accent-deep">Spiced</p>
+            <h3 class="font-headline text-title-lg text-on-surface mt-1">Amber Gourmand</h3>
+          </a>
+          <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-md">
+            <p class="font-body text-label-sm uppercase text-accent-deep">Floral</p>
+            <h3 class="font-headline text-title-lg text-on-surface mt-1">Taif Rose</h3>
+          </a>
+          <a href="#" class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-md">
+            <p class="font-body text-label-sm uppercase text-accent-deep">Clean</p>
+            <h3 class="font-headline text-title-lg text-on-surface mt-1">White Musk</h3>
+          </a>
+        </div>
+      </section>
+
+      <!-- Bestsellers 2-Col Grid -->
+      <section id="mobile-bestsellers" class="px-gutter-md py-gutter-xl border-b border-outline-variant">
+        <div class="flex items-baseline justify-between mb-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Bestsellers</h2>
+          <a href="#" class="font-body text-label-md uppercase tracking-widest text-on-surface border-b border-primary">Shop All</a>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <article class="bg-surface-bright border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+            <div class="aspect-[3/4] bg-surface-container relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMlUxsYJbnMSPOhVRELHMTz0g8edzt5DFEXFkPT61TzAtnV9Vb6nA_tzXhGO4v-QOCopnJTtN65eSoUsizj7iqBGc_k_YsmXjcZYO-fn9j2RBk8bexSGktRjpZ6Wm6iqtgRpbwbez8MjWJZNq4OKGqSeU5Np0YdkWqa2janjpdJwvmtdk5lC_0dulfWv5hN8pfGZZ96ti6z7xyYhITwPGvbdJyLGJccAgwBUxzfo1B7vTiUwNxJzLIBE8" alt="Amouage Interlude Black Iris" class="w-full h-full object-cover" data-stitch-original-src="b5e0095f124aecfa===../../images/perfume_oud_amber.jpg">
+            </div>
+            <div class="p-3 flex flex-col gap-1">
+              <p class="font-body text-label-sm uppercase text-muted-text">Amouage</p>
+              <h3 class="font-headline text-title-md text-on-surface">Interlude Black Iris</h3>
+              <p class="font-mono text-body-sm text-on-surface tabular-nums mt-1">From $18.00</p>
+            </div>
+          </article>
+          <article class="bg-surface-bright border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+            <div class="aspect-[3/4] bg-surface-container relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkp6jPhDOdAR0UvYqVXSQFCYJFluX4U-KQq4Iz-PUz3G9sseBppPnOXCtmfkYfJZXv1rNlVjwW04_xLFRCziFKsRXoIfkZ_Q4duuba1OsDxA1CACzX3Ro7ocp-_o-ji1_4BHxIHByVC7ovY1TK3PZUk6gTev3-lp4WPlF1WsH-VvRoIfXQgHq8Xq6DjlCNbJPoA22ImhJ21Ymbr3MvUs1kUep4We8_GDAG9X2ciKDP-_MKTWNzUjhcrDGI97qJ" alt="Lattafa Khamrah Qahwa" class="w-full h-full object-cover" data-stitch-original-src="71edbe08ab99a2f7===../../images/perfume_rose_saffron.jpg">
+            </div>
+            <div class="p-3 flex flex-col gap-1">
+              <p class="font-body text-label-sm uppercase text-muted-text">Lattafa</p>
+              <h3 class="font-headline text-title-md text-on-surface">Khamrah Qahwa</h3>
+              <p class="font-mono text-body-sm text-on-surface tabular-nums mt-1">From $9.00</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Decant Discovery -->
+      <section id="mobile-decants" class="px-gutter-md py-gutter-xl bg-surface-container border-b border-outline-variant">
+        <div class="aspect-[4/3] bg-surface-bright border border-outline-variant rounded-xs overflow-hidden mb-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC36lSx_f8h3Gjn3Yx6aAfqfSLvu2pEkWf5rVJ0zTuR9tzjauzKty2mROV1tvRAZvQ0wpzl7bJnmS9piDOlD94VWVxoTV1ArYmcDbjrWcEhzhPeXgp6_HiGR7Qc_00SrG3eNbzNH3A2madrIMgVkaJktmkzBznXPpBA0TXtAYssej6w96cFmg7og2xe-C6pT5XcfKqwcD9005lFDSvkFRFPntIX296Igsp35KGzNfKOfFn-SMLKhJuA8R53j627" alt="Glass perfume decant atomizers" class="w-full h-full object-cover" data-stitch-original-src="5e719f4ccb8f6824===../../images/decant_discovery_set.jpg">
+        </div>
+        <p class="font-body text-label-sm uppercase tracking-widest text-accent-deep">The Decant Programme</p>
+        <h2 class="font-headline text-display-md-mobile text-on-surface mt-1" data-design-text-token="display-md-mobile">Wear Before You Commit.</h2>
+        <p class="font-body text-body-md text-muted-text mt-gutter-sm">Hand-filled 5ml, 10ml, and 30ml glass atomizers from authentic flacons.</p>
+        <a href="#" class="mt-gutter-md inline-block w-full py-3 bg-primary text-on-primary rounded-xs text-center font-body text-label-lg uppercase tracking-widest">Build Discovery Set</a>
+      </section>
+
+      <!-- Dark Brand Story -->
+      <section class="px-gutter-md py-gutter-xl bg-dark-section text-on-dark-section">
+        <p class="font-body text-label-sm uppercase tracking-widest text-accent">Our Philosophy</p>
+        <h2 class="font-headline text-headline-lg-mobile text-on-dark-section mt-1" data-design-text-token="headline-lg-mobile">Heritage Craft, Accessible Discovery.</h2>
+        <p class="font-body text-body-md text-on-dark-section-muted mt-gutter-sm">
+          Arabian perfumery celebrates patience—resin aged in clay, rose petals distilled at dawn, and oud layered to linger.
+        </p>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-dark-section text-on-dark-section px-gutter-md py-gutter-xl border-t border-outline/20">
+      <p class="font-headline text-headline-sm tracking-widest uppercase">PERFUMEPAGLU</p>
+      <p class="font-body text-body-sm text-on-dark-section-muted mt-2">Find Your Next Obsession.</p>
+      <p class="font-body text-body-sm text-on-dark-section-muted mt-gutter-lg">© 2026 PERFUMEPAGLU. Portfolio Demonstration.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var openBtn = document.getElementById('mobile-menu-open');
+      var closeBtn = document.getElementById('mobile-menu-close');
+      var drawer = document.getElementById('mobile-drawer');
+      if (openBtn && closeBtn && drawer) {
+        openBtn.addEventListener('click', function () { drawer.hidden = false; });
+        closeBtn.addEventListener('click', function () { drawer.hidden = true; });
+      }
+    })();
+  </script>
+
+
+</body></html>
