@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Product Editor — PERFUMEPAGLU</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="45b3868400e6d731===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-background': '#F8F6F1',
+        'secondary-background': '#EEEAE2',
+        'primary-text': '#25231F',
+        'secondary-text': '#77736B',
+        'muted-text': '#5E5A53',
+        'accent': '#B39A70',
+        'accent-deep': '#705B37',
+        'white': '#FFFFFF',
+        'dark-section': '#24221F',
+        'on-dark-section': '#F8F6F1',
+        'on-dark-section-muted': '#CBC6BF',
+        'primary': '#25231F',
+        'on-primary': '#FFFFFF',
+        'surface': '#F8F6F1',
+        'on-surface': '#25231F',
+        'surface-container': '#EEEAE2',
+        'surface-container-low': '#F3EFE8',
+        'surface-bright': '#FFFFFF',
+        'outline': '#CBC6BF',
+        'outline-variant': '#E2DDD3',
+        'success': '#2F6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6220',
+        'on-warning': '#FFFFFF',
+        'error': '#A32A29',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&amp;family=Lato:wght@300;400;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Shared AdminSidebar -->
+    <aside class="w-64 min-h-screen bg-dark-section text-on-dark-section p-gutter-lg flex flex-col justify-between shrink-0">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="border-b border-outline/20 pb-gutter-md">
+          <p class="font-headline text-headline-sm tracking-widest uppercase text-on-dark-section">PERFUMEPAGLU</p>
+          <p class="font-body text-label-sm uppercase tracking-widest text-accent mt-1">Admin Atelier</p>
+        </div>
+        <nav aria-label="Admin Navigation" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs bg-surface/10 text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            <span>Products</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span>Orders</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+            <span>Brands</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+            <span>Decant Inventory</span>
+          </a>
+        </nav>
+      </div>
+      <div class="border-t border-outline/20 pt-gutter-md">
+        <p class="font-body text-body-sm text-on-dark-section-muted">Demo Portfolio Mode</p>
+      </div>
+    </aside>
+
+    <!-- Main Editor Workspace -->
+    <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+      <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-lg">
+        <div>
+          <p class="font-body text-label-sm uppercase tracking-widest text-accent-deep">Catalogue Management</p>
+          <h1 class="font-headline text-headline-lg text-on-surface mt-0.5">Edit Fragrance: Interlude Black Iris</h1>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" class="px-gutter-lg py-2.5 border border-outline-variant bg-surface-bright rounded-xs font-body text-label-md uppercase tracking-widest text-on-surface hover:border-primary">Discard</button>
+          <button type="button" class="px-gutter-lg py-2.5 bg-primary text-on-primary rounded-xs font-body text-label-md uppercase tracking-widest hover:bg-dark-section">Save Changes</button>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Core Details & Variants -->
+        <section class="col-span-8 flex flex-col gap-gutter-lg">
+          <div class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface">General Information</h2>
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-on-surface">Fragrance Name</span>
+                <input type="text" value="Interlude Black Iris" class="px-3.5 py-2 bg-surface-bright border border-outline-variant rounded-xs font-body text-body-md text-on-surface">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-md text-on-surface">Brand / House</span>
+                <select class="px-3.5 py-2 bg-surface-bright border border-outline-variant rounded-xs font-body text-body-md text-on-surface">
+                  <option selected>Amouage</option>
+                  <option>Lattafa Pride</option>
+                  <option>Maison Rasasi</option>
+                  <option>Swiss Arabian</option>
+                </select>
+              </label>
+            </div>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-md text-on-surface">Editorial Description</span>
+              <textarea rows="3" class="px-3.5 py-2 bg-surface-bright border border-outline-variant rounded-xs font-body text-body-md text-on-surface">A smoother, velvety interpretation of the iconic smoked-incense signature, balancing cool orris butter against warm frankincense and dark agarwood.</textarea>
+            </label>
+          </div>
+
+          <!-- Notes Pyramid -->
+          <div class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface">Olfactory Notes Pyramid</h2>
+            <div class="grid grid-cols-3 gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-sm uppercase text-accent-deep">Top Notes</span>
+                <input type="text" value="Bergamot, Rosemary, Violet Leaf" class="px-3 py-2 bg-surface-bright border border-outline-variant rounded-xs font-body text-body-sm">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-sm uppercase text-accent-deep">Heart Notes</span>
+                <input type="text" value="Orris Butter, Frankincense, Myrrh" class="px-3 py-2 bg-surface-bright border border-outline-variant rounded-xs font-body text-body-sm">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-sm uppercase text-accent-deep">Base Notes</span>
+                <input type="text" value="Agarwood (Oud), Leather, Sandalwood" class="px-3 py-2 bg-surface-bright border border-outline-variant rounded-xs font-body text-body-sm">
+              </label>
+            </div>
+          </div>
+
+          <!-- Variant & Inventory Management -->
+          <div class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface">Variants &amp; Inventory</h2>
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-container border-b border-outline-variant">
+                <tr>
+                  <th class="px-3 py-2 font-body text-label-sm uppercase text-muted-text">Size</th>
+                  <th class="px-3 py-2 font-body text-label-sm uppercase text-muted-text">SKU</th>
+                  <th class="px-3 py-2 font-body text-label-sm uppercase text-muted-text">Price ($)</th>
+                  <th class="px-3 py-2 font-body text-label-sm uppercase text-muted-text">Stock</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr>
+                  <td class="px-3 py-2.5 font-mono text-body-sm">5ml Decant</td>
+                  <td class="px-3 py-2.5 font-mono text-body-sm text-muted-text">AMG-IBI-05</td>
+                  <td class="px-3 py-2.5"><input type="text" value="18.00" class="w-24 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                  <td class="px-3 py-2.5"><input type="text" value="18" class="w-20 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2.5 font-mono text-body-sm">10ml Decant</td>
+                  <td class="px-3 py-2.5 font-mono text-body-sm text-muted-text">AMG-IBI-10</td>
+                  <td class="px-3 py-2.5"><input type="text" value="34.00" class="w-24 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                  <td class="px-3 py-2.5"><input type="text" value="12" class="w-20 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2.5 font-mono text-body-sm">30ml Flacon</td>
+                  <td class="px-3 py-2.5 font-mono text-body-sm text-muted-text">AMG-IBI-30</td>
+                  <td class="px-3 py-2.5"><input type="text" value="92.00" class="w-24 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                  <td class="px-3 py-2.5"><input type="text" value="6" class="w-20 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2.5 font-mono text-body-sm">100ml Full Bottle</td>
+                  <td class="px-3 py-2.5 font-mono text-body-sm text-muted-text">AMG-IBI-100</td>
+                  <td class="px-3 py-2.5"><input type="text" value="265.00" class="w-24 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                  <td class="px-3 py-2.5"><input type="text" value="4" class="w-20 px-2 py-1 border border-outline-variant rounded-xs font-mono text-body-sm tabular-nums"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Right: Image Upload Interface -->
+        <aside class="col-span-4 flex flex-col gap-gutter-lg">
+          <div class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface">Product Imagery</h2>
+            <div class="aspect-[4/5] bg-surface-container border border-outline-variant rounded-xs overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMlUxsYJbnMSPOhVRELHMTz0g8edzt5DFEXFkPT61TzAtnV9Vb6nA_tzXhGO4v-QOCopnJTtN65eSoUsizj7iqBGc_k_YsmXjcZYO-fn9j2RBk8bexSGktRjpZ6Wm6iqtgRpbwbez8MjWJZNq4OKGqSeU5Np0YdkWqa2janjpdJwvmtdk5lC_0dulfWv5hN8pfGZZ96ti6z7xyYhITwPGvbdJyLGJccAgwBUxzfo1B7vTiUwNxJzLIBE8" alt="Interlude Black Iris preview" class="w-full h-full object-cover" data-stitch-original-src="b5e0095f124aecfa===../../images/perfume_oud_amber.jpg">
+            </div>
+            <div class="border border-dashed border-outline rounded-xs p-gutter-lg text-center bg-surface-container-low">
+              <span class="material-symbols-outlined text-headline-md text-muted-text" aria-hidden="true">cloud_upload</span>
+              <p class="font-body text-body-sm text-on-surface mt-2">Drop studio photography here</p>
+              <p class="font-body text-label-sm text-muted-text mt-1">JPG or PNG up to 5MB</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary-background: #F8F6F1;
+  --color-secondary-background: #EEEAE2;
+  --color-primary-text: #25231F;
+  --color-secondary-text: #77736B;
+  --color-muted-text: #5E5A53;
+  --color-accent: #B39A70;
+  --color-accent-deep: #705B37;
+  --color-dark-section: #24221F;
+  --color-on-dark-section: #F8F6F1;
+  --color-on-dark-section-muted: #CBC6BF;
+  --color-primary: #25231F;
+  --color-on-primary: #FFFFFF;
+  --color-surface: #F8F6F1;
+  --color-on-surface: #25231F;
+  --color-surface-container: #EEEAE2;
+  --color-surface-container-low: #F3EFE8;
+  --color-surface-bright: #FFFFFF;
+  --color-outline: #CBC6BF;
+  --color-outline-variant: #E2DDD3;
+  --color-success: #2F6B4E;
+  --color-on-success: #FFFFFF;
+  --color-warning: #8A6220;
+  --color-on-warning: #FFFFFF;
+  --color-error: #A32A29;
+  --color-on-error: #FFFFFF;
+
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-headline: var(--font-cormorant), Georgia, serif;
+  --font-title: var(--font-lato), system-ui, sans-serif;
+  --font-body: var(--font-lato), system-ui, sans-serif;
+  --font-label: var(--font-lato), system-ui, sans-serif;
+  --font-mono: var(--font-source-code-pro), monospace;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+@layer base {
+  html {
+    background-color: #F8F6F1;
+    color: #25231F;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F8F6F1;
+    color: #25231F;
+    font-family: var(--font-lato), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

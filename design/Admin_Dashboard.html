@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — PERFUMEPAGLU</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="45b3868400e6d731===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-background': '#F8F6F1',
+        'secondary-background': '#EEEAE2',
+        'primary-text': '#25231F',
+        'secondary-text': '#77736B',
+        'muted-text': '#5E5A53',
+        'accent': '#B39A70',
+        'accent-deep': '#705B37',
+        'white': '#FFFFFF',
+        'dark-section': '#24221F',
+        'on-dark-section': '#F8F6F1',
+        'on-dark-section-muted': '#CBC6BF',
+        'primary': '#25231F',
+        'on-primary': '#FFFFFF',
+        'surface': '#F8F6F1',
+        'on-surface': '#25231F',
+        'surface-container': '#EEEAE2',
+        'surface-container-low': '#F3EFE8',
+        'surface-bright': '#FFFFFF',
+        'outline': '#CBC6BF',
+        'outline-variant': '#E2DDD3',
+        'success': '#2F6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#8A6220',
+        'on-warning': '#FFFFFF',
+        'error': '#A32A29',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&amp;family=Lato:wght@300;400;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Shared AdminSidebar -->
+    <aside class="w-64 min-h-screen bg-dark-section text-on-dark-section p-gutter-lg flex flex-col justify-between shrink-0">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="border-b border-outline/20 pb-gutter-md">
+          <p class="font-headline text-headline-sm tracking-widest uppercase text-on-dark-section">PERFUMEPAGLU</p>
+          <p class="font-body text-label-sm uppercase tracking-widest text-accent mt-1">Admin Atelier</p>
+        </div>
+        <nav aria-label="Admin Navigation" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs bg-surface/10 text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            <span>Products</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span>Orders</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+            <span>Brands</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xs text-on-dark-section-muted hover:text-on-dark-section font-body text-label-md uppercase tracking-wider">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+            <span>Decant Inventory</span>
+          </a>
+        </nav>
+      </div>
+      <div class="border-t border-outline/20 pt-gutter-md">
+        <p class="font-body text-body-sm text-on-dark-section-muted">Demo Portfolio Mode</p>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+      <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-lg">
+        <div>
+          <p class="font-body text-label-sm uppercase tracking-widest text-accent-deep">Operations Overview</p>
+          <h1 class="font-headline text-headline-lg text-on-surface mt-0.5">Storefront &amp; Inventory</h1>
+        </div>
+        <button type="button" class="px-gutter-lg py-2.5 bg-primary text-on-primary rounded-xs font-body text-label-md uppercase tracking-widest hover:bg-dark-section">+ Add Fragrance</button>
+      </header>
+
+      <!-- KPI Cards (Demo Data) -->
+      <section class="grid grid-cols-4 gap-gutter-lg">
+        <article class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg">
+          <p class="font-body text-label-sm uppercase tracking-wider text-muted-text">Demo Sales (30d)</p>
+          <p class="font-mono text-headline-md text-on-surface mt-2 tabular-nums">$14,820</p>
+          <p class="font-body text-body-sm text-success mt-1">+12.4% vs prior period</p>
+        </article>
+        <article class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg">
+          <p class="font-body text-label-sm uppercase tracking-wider text-muted-text">Total Fragrances</p>
+          <p class="font-mono text-headline-md text-on-surface mt-2 tabular-nums">48</p>
+          <p class="font-body text-body-sm text-muted-text mt-1">Across 8 Arabian houses</p>
+        </article>
+        <article class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg">
+          <p class="font-body text-label-sm uppercase tracking-wider text-muted-text">Total Orders</p>
+          <p class="font-mono text-headline-md text-on-surface mt-2 tabular-nums">312</p>
+          <p class="font-body text-body-sm text-muted-text mt-1">68% decant discovery orders</p>
+        </article>
+        <article class="bg-surface-bright border border-outline-variant rounded-sm p-gutter-lg">
+          <p class="font-body text-label-sm uppercase tracking-wider text-muted-text">Low Stock Alerts</p>
+          <p class="font-mono text-headline-md text-warning mt-2 tabular-nums">4</p>
+          <p class="font-body text-body-sm text-muted-text mt-1">10ml atomizers &amp; Amouage</p>
+        </article>
+      </section>
+
+      <!-- Recent Orders & Product Management -->
+      <section class="grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-7 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface">Product Management</h2>
+          <div class="bg-surface-bright border border-outline-variant rounded-sm overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-container border-b border-outline-variant">
+                <tr>
+                  <th class="px-4 py-3 font-body text-label-sm uppercase tracking-wider text-muted-text">Fragrance</th>
+                  <th class="px-4 py-3 font-body text-label-sm uppercase tracking-wider text-muted-text">Brand</th>
+                  <th class="px-4 py-3 font-body text-label-sm uppercase tracking-wider text-muted-text">Stock</th>
+                  <th class="px-4 py-3 font-body text-label-sm uppercase tracking-wider text-muted-text text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr>
+                  <td class="px-4 py-3.5 font-body text-body-md text-on-surface">Interlude Black Iris</td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-muted-text">Amouage</td>
+                  <td class="px-4 py-3.5 font-mono text-body-sm text-success tabular-nums">24 units</td>
+                  <td class="px-4 py-3.5 text-right"><a href="#" class="font-body text-label-sm uppercase text-accent-deep hover:underline">Edit</a></td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3.5 font-body text-body-md text-on-surface">Khamrah Qahwa</td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-muted-text">Lattafa</td>
+                  <td class="px-4 py-3.5 font-mono text-body-sm text-success tabular-nums">52 units</td>
+                  <td class="px-4 py-3.5 text-right"><a href="#" class="font-body text-label-sm uppercase text-accent-deep hover:underline">Edit</a></td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3.5 font-body text-body-md text-on-surface">La Yuqawam Homme</td>
+                  <td class="px-4 py-3.5 font-body text-body-sm text-muted-text">Rasasi</td>
+                  <td class="px-4 py-3.5 font-mono text-body-sm text-warning tabular-nums">4 units</td>
+                  <td class="px-4 py-3.5 text-right"><a href="#" class="font-body text-label-sm uppercase text-accent-deep hover:underline">Edit</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface">Recent Orders</h2>
+          <div class="bg-surface-bright border border-outline-variant rounded-sm divide-y divide-outline-variant">
+            <div class="p-4 flex items-center justify-between">
+              <div>
+                <p class="font-mono text-mono-md text-on-surface tabular-nums">#PG-2051</p>
+                <p class="font-body text-body-sm text-muted-text">Zara Al-Mansoor • 2 items</p>
+              </div>
+              <div class="text-right">
+                <p class="font-mono text-mono-md text-on-surface tabular-nums">$52.00</p>
+                <p class="font-body text-label-sm uppercase text-accent-deep">Processing</p>
+              </div>
+            </div>
+            <div class="p-4 flex items-center justify-between">
+              <div>
+                <p class="font-mono text-mono-md text-on-surface tabular-nums">#PG-2050</p>
+                <p class="font-body text-body-sm text-muted-text">Rohan Kapoor • 1 item</p>
+              </div>
+              <div class="text-right">
+                <p class="font-mono text-mono-md text-on-surface tabular-nums">$265.00</p>
+                <p class="font-body text-label-sm uppercase text-success">Shipped</p>
+              </div>
+            </div>
+            <div class="p-4 flex items-center justify-between">
+              <div>
+                <p class="font-mono text-mono-md text-on-surface tabular-nums">#PG-2049</p>
+                <p class="font-body text-body-sm text-muted-text">Nadia Hassan • 3 items</p>
+              </div>
+              <div class="text-right">
+                <p class="font-mono text-mono-md text-on-surface tabular-nums">$41.00</p>
+                <p class="font-body text-label-sm uppercase text-success">Delivered</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>
