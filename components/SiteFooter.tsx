@@ -1,10 +1,17 @@
+'use client';
+
 import Link from 'next/link';
+import { isAdminEmail } from '@/lib/admin-access';
+import { useStore } from './StoreProvider';
 
 interface SiteFooterProps {
   variant?: 'full' | 'compact';
 }
 
 export function SiteFooter({ variant = 'compact' }: SiteFooterProps) {
+  const { user } = useStore();
+  const canAccessAdmin = user.isSignedIn && isAdminEmail(user.email);
+
   if (variant === 'full') {
     return (
       <footer className="bg-dark-section text-on-dark-section py-12 md:py-16">
@@ -67,9 +74,11 @@ export function SiteFooter({ variant = 'compact' }: SiteFooterProps) {
             <Link href="/account" className="font-body text-[13px] text-on-dark-section-muted hover:text-on-dark-section">
               Account &amp; Orders
             </Link>
-            <Link href="/admin" className="font-body text-[13px] text-on-dark-section-muted hover:text-on-dark-section">
-              Admin Portal
-            </Link>
+            {canAccessAdmin && (
+              <Link href="/admin" className="font-body text-[13px] text-on-dark-section-muted hover:text-on-dark-section">
+                Admin Portal
+              </Link>
+            )}
           </div>
         </div>
 
@@ -78,9 +87,11 @@ export function SiteFooter({ variant = 'compact' }: SiteFooterProps) {
             © 2026 PERFUMEPAGLU. Portfolio Demonstration.
           </p>
           <div className="flex items-center gap-4">
-            <Link href="/admin" className="md:hidden font-body text-[13px] text-accent hover:text-on-dark-section">
-              Admin Portal
-            </Link>
+            {canAccessAdmin && (
+              <Link href="/admin" className="md:hidden font-body text-[13px] text-accent hover:text-on-dark-section">
+                Admin Portal
+              </Link>
+            )}
             <p className="font-body text-[13px] text-on-dark-section-muted">
               Crafted with quiet precision.
             </p>
@@ -100,9 +111,11 @@ export function SiteFooter({ variant = 'compact' }: SiteFooterProps) {
           <Link href="/shop" className="font-body text-[13px] text-on-dark-section-muted hover:text-on-dark-section">
             Shop Catalogue
           </Link>
-          <Link href="/admin" className="font-body text-[13px] text-on-dark-section-muted hover:text-on-dark-section">
-            Admin Portal
-          </Link>
+          {canAccessAdmin && (
+            <Link href="/admin" className="font-body text-[13px] text-on-dark-section-muted hover:text-on-dark-section">
+              Admin Portal
+            </Link>
+          )}
           <p className="font-body text-[13px] text-on-dark-section-muted">
             © 2026 PERFUMEPAGLU.
           </p>

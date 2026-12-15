@@ -35,17 +35,17 @@ The project reference is in the Supabase project URL: `https://YOUR_PROJECT_REF.
 
 ## Administrator Setup
 
-Create the intended admin user through Supabase Auth first. Promote only that user through the trusted Supabase SQL editor or a privileged migration, substituting the verified account email:
+The admin portal is restricted to `massiveflame0109@gmail.com` and requires that account to have an `admin` row in `public.user_roles`. New signups receive only the customer role. The route guard and database role function both check the authenticated email; other accounts cannot use the admin portal even if an old admin role row remains.
 
 ```sql
 insert into public.user_roles (user_id, role)
 select id, 'admin'
 from auth.users
-where email = 'admin@example.com'
+where lower(email) = 'massiveflame0109@gmail.com'
 on conflict (user_id, role) do nothing;
 ```
 
-Never expose a service-role key or grant admin roles from client-side code. `/admin` checks the user's server-verified session and `user_roles` row; RLS applies the same role check to protected database operations.
+Never expose a service-role key or grant admin roles from client-side code. `/admin` checks the user's server-verified session, allowlisted email, and `user_roles` row; RLS applies the same checks to protected database operations.
 
 ## Authentication Status
 

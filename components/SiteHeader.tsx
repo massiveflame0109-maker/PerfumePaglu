@@ -15,6 +15,7 @@ import {
 import { AnimatePresence, motion } from 'motion/react';
 import { useStore } from './StoreProvider';
 import { SafeImage } from './SafeImage';
+import { isAdminEmail } from '@/lib/admin-access';
 
 interface SiteHeaderProps {
   mobileBackHref?: string;
@@ -24,6 +25,7 @@ export function SiteHeader({ mobileBackHref }: SiteHeaderProps) {
   const pathname = usePathname();
   const router = useRouter();
   const { totalCartCount, wishlist, user, products } = useStore();
+  const canAccessAdmin = user.isSignedIn && isAdminEmail(user.email);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -253,13 +255,15 @@ export function SiteHeader({ mobileBackHref }: SiteHeaderProps) {
                   <Heart className="w-4 h-4" />
                   <span>Wishlist ({wishlist.length})</span>
                 </Link>
-                <Link
-                  href="/admin"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center gap-2 font-body text-[13px] text-muted-text py-2"
-                >
-                  <span>Admin Atelier</span>
-                </Link>
+                {canAccessAdmin && (
+                  <Link
+                    href="/admin"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex items-center gap-2 font-body text-[13px] text-muted-text py-2"
+                  >
+                    <span>Admin Atelier</span>
+                  </Link>
+                )}
               </div>
             </motion.nav>
           </motion.div>

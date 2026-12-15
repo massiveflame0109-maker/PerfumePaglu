@@ -1,5 +1,6 @@
 import { createServerClient } from '@supabase/ssr';
 import { NextResponse, type NextRequest } from 'next/server';
+import { isAdminEmail } from './lib/admin-access';
 import { getSupabaseEnv, isSupabaseConfigured } from './lib/supabase/env';
 
 function redirectToLogin(request: NextRequest) {
@@ -47,6 +48,10 @@ export async function middleware(request: NextRequest) {
   }
 
   if (isAdminRoute && user) {
+    if (!isAdminEmail(user.email)) {
+      return NextResponse.redirect(new URL('/account?access=denied', request.url));
+    }
+
     const { data: adminRole, error } = await supabase
       .from('user_roles')
       .select('user_id')
